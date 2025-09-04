@@ -1,0 +1,44 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+.vscode/
+# Build results
+[Dd]ebug/
+[Rr]elease/
+# NuGet
+*.nupkg
+# Visual Studio Code
+.history/
+# OS generated files
+.DS_Store
+Thumbs.db
+# Rider
+.idea/
+# Logs
+*.log
+# Test results
+TestResults/
+# Others
+*.swp
+*.tmp
+*.bak
+*.pid
+*.seed
+*.orig
+# dotenv
+.env
+# Swagger
+swagger/
+# Coverage
+coverage/
+.coverage
+*.coverage
+*.coveragexml
+# Others
+*.db
+*.sqlite
